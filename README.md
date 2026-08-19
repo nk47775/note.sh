@@ -1,2 +1,1 @@
-# note.sh
-Pro notes
+bash note.sh
